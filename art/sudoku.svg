@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="510" viewBox="0 0 510 510" role="img" aria-labelledby="name">
+  <title id="name">The 85 clues from Gonçalo Perdigão’s 16 × 16 XOR Sudoku theorem</title>
+  <rect width="510" height="510" rx="26" fill="#0c1529"/>
+  <g transform="translate(21 21)">
+    <g fill="#172848">
+      <rect x="0" y="0" width="114" height="114" rx="6"/>
+      <rect x="118" y="0" width="114" height="114" rx="6"/>
+      <rect x="236" y="0" width="114" height="114" rx="6"/>
+      <rect x="354" y="0" width="114" height="114" rx="6"/>
+      <rect x="0" y="118" width="114" height="114" rx="6"/>
+      <rect x="118" y="118" width="114" height="114" rx="6"/>
+      <rect x="236" y="118" width="114" height="114" rx="6"/>
+      <rect x="354" y="118" width="114" height="114" rx="6"/>
+      <rect x="0" y="236" width="114" height="114" rx="6"/>
+      <rect x="118" y="236" width="114" height="114" rx="6"/>
+      <rect x="236" y="236" width="114" height="114" rx="6"/>
+      <rect x="354" y="236" width="114" height="114" rx="6"/>
+      <rect x="0" y="354" width="114" height="114" rx="6"/>
+      <rect x="118" y="354" width="114" height="114" rx="6"/>
+      <rect x="236" y="354" width="114" height="114" rx="6"/>
+      <rect x="354" y="354" width="114" height="114" rx="6"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#91fce4">
+      <text x="15" y="22">0</text>
+      <text x="43" y="22">4</text>
+      <text x="161" y="22">5</text>
+      <text x="307" y="22">A</text>
+      <text x="453" y="22">F</text>
+      <text x="71" y="50">9</text>
+      <text x="217" y="50">C</text>
+      <text x="279" y="50">7</text>
+      <text x="335" y="50">F</text>
+      <text x="369" y="50">2</text>
+      <text x="43" y="78">6</text>
+      <text x="99" y="78">E</text>
+      <text x="133" y="78">3</text>
+      <text x="189" y="78">B</text>
+      <text x="251" y="78">0</text>
+      <text x="369" y="78">1</text>
+      <text x="15" y="106">3</text>
+      <text x="189" y="106">A</text>
+      <text x="251" y="106">1</text>
+      <text x="335" y="106">D</text>
+      <text x="397" y="106">4</text>
+      <text x="425" y="106">8</text>
+      <text x="71" y="140">C</text>
+      <text x="189" y="140">D</text>
+      <text x="251" y="140">6</text>
+      <text x="307" y="140">E</text>
+      <text x="397" y="140">3</text>
+      <text x="453" y="140">B</text>
+      <text x="15" y="168">5</text>
+      <text x="99" y="168">9</text>
+      <text x="161" y="168">0</text>
+      <text x="189" y="168">C</text>
+      <text x="251" y="168">7</text>
+      <text x="425" y="168">E</text>
+      <text x="43" y="196">2</text>
+      <text x="133" y="196">7</text>
+      <text x="335" y="196">8</text>
+      <text x="425" y="196">D</text>
+      <text x="453" y="196">9</text>
+      <text x="71" y="224">F</text>
+      <text x="161" y="224">2</text>
+      <text x="217" y="224">A</text>
+      <text x="279" y="224">1</text>
+      <text x="369" y="224">4</text>
+      <text x="15" y="258">8</text>
+      <text x="133" y="258">9</text>
+      <text x="189" y="258">1</text>
+      <text x="217" y="258">5</text>
+      <text x="279" y="258">E</text>
+      <text x="369" y="258">B</text>
+      <text x="43" y="286">D</text>
+      <text x="133" y="286">8</text>
+      <text x="307" y="286">3</text>
+      <text x="425" y="286">2</text>
+      <text x="453" y="286">6</text>
+      <text x="15" y="314">A</text>
+      <text x="161" y="314">F</text>
+      <text x="307" y="314">0</text>
+      <text x="335" y="314">4</text>
+      <text x="397" y="314">D</text>
+      <text x="71" y="342">3</text>
+      <text x="99" y="342">7</text>
+      <text x="217" y="342">6</text>
+      <text x="251" y="342">9</text>
+      <text x="397" y="342">C</text>
+      <text x="99" y="376">0</text>
+      <text x="133" y="376">D</text>
+      <text x="161" y="376">9</text>
+      <text x="335" y="376">2</text>
+      <text x="425" y="376">7</text>
+      <text x="99" y="404">1</text>
+      <text x="189" y="404">4</text>
+      <text x="279" y="404">B</text>
+      <text x="369" y="404">E</text>
+      <text x="397" y="404">A</text>
+      <text x="71" y="432">6</text>
+      <text x="217" y="432">3</text>
+      <text x="251" y="432">C</text>
+      <text x="279" y="432">8</text>
+      <text x="425" y="432">5</text>
+      <text x="15" y="460">F</text>
+      <text x="43" y="460">B</text>
+      <text x="133" y="460">E</text>
+      <text x="307" y="460">5</text>
+      <text x="453" y="460">0</text>
+    </g>
+  </g>
+</svg>
