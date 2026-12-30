@@ -1,6 +1,6 @@
 # Gonçalo Perdigão
 
-I build interactive experiments and use Lean 4 to verify mathematics.
+I build interactive experiments, verify mathematics in Lean 4 and use AI to review rare disease literature.
 
 **[Explore the sketch gallery](https://gperdigao.github.io/buildingcreativemachines/) · [View verified proofs](https://prove2.me/users/goncalo-perdigao-8492337a-0156-4738-afbd-f2541e317cbe)**
 
@@ -9,6 +9,12 @@ I build interactive experiments and use Lean 4 to verify mathematics.
 - **[Building Creative Machines](https://github.com/gperdigao/buildingcreativemachines)** — The code behind 244 interactive experiments in generative art, simulation, and games. [Read the publication](https://www.buildingcreativemachines.com/).
 - **[SqueezeBench](https://github.com/gperdigao/SqueezeBench)** — A Lean benchmark for upper and lower bounds in extremal combinatorics. [See how to check a record](https://github.com/gperdigao/SqueezeBench#check-a-record).
 - **[pequalnp-proofs](https://github.com/gperdigao/pequalnp-proofs)** — My fork of a collaborative complexity-theory project. [See my merged Lean contribution on Boolean circuits](https://github.com/open-goat/pequalnp-proofs/pull/23521).
+
+## OpenGoat · Rare diseases
+
+I checked how published papers describe links between genes, treatments and rare diseases. My [public evidence index](https://github.com/gperdigao/opengoat-research-record/blob/main/evidence.csv) connects **417 credited tasks** to **225 publication links** across two sessions.
+
+[Three readings on Fabry disease](https://github.com/gperdigao/opengoat-research-record/blob/main/fabry.md) · [Research record and methods](https://github.com/gperdigao/opengoat-research-record) · [OpenGoat profile](https://opengoat.com/u/gperdigao)
 
 ## Prove2Me
 
