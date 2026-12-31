@@ -4,7 +4,7 @@ I’m the co-founder and managing director of [Algorithm G](https://algorithmg.x
 
 Here on GitHub, I build interactive sketches, write mathematical proofs in Lean 4 and use AI to trace research claims back to the papers they came from.
 
-**[Open research](https://algorithmg.xyz/science/open-research/)** &nbsp; · &nbsp; **[Writing](https://www.buildingcreativemachines.com/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/goncaloperdigao/)**
+**[Wildfire research](#wildfire-research)** &nbsp; · &nbsp; **[Open research](https://algorithmg.xyz/science/open-research/)** &nbsp; · &nbsp; **[Writing](https://www.buildingcreativemachines.com/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/goncaloperdigao/)**
 
 ## Building Creative Machines
 
@@ -47,6 +47,16 @@ A harder question is whether *any* set of 84 clues could uniquely determine the 
 On [Prove2Me](https://prove2.me/users/goncalo-perdigao-8492337a-0156-4738-afbd-f2541e317cbe), I’ve contributed **851 accepted proofs across 40 missions** and led two missions, [XOR Sudoku](https://github.com/gperdigao/xor-sudoku-85/blob/main/PROOFS.md) and [Hadamard matrices of order 2396](https://prove2.me/missions/Existence_of_a_Hadamard_Matrix_of_Order_2396).
 
 [Random-sign sums](https://prove2.me/theorems/c7970e8c-80ed-5544-a132-6bb39944002e) · [Near-closing tetrahedra](https://prove2.me/theorems/45da3c39-be5e-542d-aa76-730d3194a45d) · [Sudoku resolution bounds](https://prove2.me/theorems/1328e118-fbd1-424e-9e6c-c97251683d62)
+
+## Wildfire research
+
+**Can perfect information arrive too late?** I studied how long a reviewer can wait for better information when several wildfire reports arrive together.
+
+In a retrospective test in Portugal, an immediate ranking picked **145 large fires** before the first recorded intervention. After a 15-minute wait, even a reviewer who knew the final sizes could pick at most **66** in time. In Spain and Alberta, the delayed ceiling was higher than the immediate score.
+
+The Lean proof establishes the cutoff for a fixed set of deadlines. The historical comparison uses simulated review slots and cannot tell us whether an earlier review would have prevented damage.
+
+[Read the working paper](https://doi.org/10.5281/zenodo.25840270) · [Check the rank lemma in Lean](https://prove2.me/theorems/015d9ddf-e276-5eff-ab2d-ec23d6602c63)
 
 ## Rare disease research
 
